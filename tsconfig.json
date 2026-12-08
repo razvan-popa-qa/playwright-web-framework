@@ -1,0 +1,15 @@
+{
+  // Used by `npm run typecheck` and by your editor for autocomplete and errors.
+  // Playwright itself compiles TypeScript on the fly, so this file does not affect test runs.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}
