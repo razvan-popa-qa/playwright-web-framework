@@ -1,5 +1,8 @@
 # Playwright Web Test Automation Framework
 
+[![Web tests](https://github.com/razvan-popa-qa/playwright-web-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/razvan-popa-qa/playwright-web-framework/actions/workflows/tests.yml)
+[![Allure report](https://img.shields.io/badge/Allure-report-orange)](https://razvan-popa-qa.github.io/playwright-web-framework/)
+
 A web UI test automation framework built with **Playwright** and **TypeScript**, testing the public demo shop [SauceDemo](https://www.saucedemo.com).
 
 It is a learning and portfolio project that shows how a real-world framework is structured: Page Object Model, custom fixtures, a one-time login shared by all tests, environment config, test data separated from tests, tags, and **Allure** reporting.
@@ -55,6 +58,8 @@ Optional: copy `.env.example` to `.env` to point the tests at another URL or use
 
 ## Reports
 
+**Live Allure report from CI** (latest run on `main`): https://razvan-popa-qa.github.io/playwright-web-framework/
+
 **Playwright HTML report**, created on every run:
 ```bash
 npm run report
@@ -74,7 +79,8 @@ Failed tests keep a screenshot, a video and a Playwright trace. Open a trace fro
 
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how the pieces fit together and why
 - [docs/HOW-TO.md](docs/HOW-TO.md): adding a page, a test or test data; debugging failures
+- [docs/CI.md](docs/CI.md): the GitHub Actions workflow and the published report
 
 ## Tech stack
 
-Playwright Test · TypeScript · Allure Report · dotenv
+Playwright Test · TypeScript · Allure Report · dotenv · GitHub Actions · GitHub Pages
